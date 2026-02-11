@@ -1,0 +1,14 @@
+# Image is built from Dockerfile (Linux, Node, Chromium, app deps).
+# docker-compose.yml only defines how to run: ports, volumes, env.
+services:
+  api:
+    build: .
+    ports:
+      - "3999:3999"
+    volumes:
+      - ./output:/app/output
+    environment:
+      - NODE_ENV=production
+      - CHROMIUM_BIN=/usr/bin/chromium
+      # Set BASE_URL when behind a domain so Swagger "Try it out" calls the right host (e.g. https://techstack.coraltriangle.dev)
+      # - BASE_URL=https://techstack.coraltriangle.dev

@@ -1,0 +1,21 @@
+{
+  "url": "https://coraltriangle.io",
+  "output": "coraltriangle_io",
+  "headers": {},
+  "localStorage": {},
+  "sessionStorage": {},
+  "batchSize": 5,
+  "delay": 500,
+  "maxDepth": 2,
+  "maxUrls": 15,
+  "maxWait": 30000,
+  "recursive": true,
+  "probe": "full",
+  "noScripts": false,
+  "noRedirect": false,
+  "extended": false,
+  "fast": false,
+  "debug": false,
+  "htmlMaxCols": 2000,
+  "htmlMaxRows": 3000
+}
